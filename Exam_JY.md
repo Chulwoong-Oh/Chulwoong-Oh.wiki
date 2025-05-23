@@ -1,5 +1,6 @@
 ## OJY 수능 성공 계획
 
+## Roadmap
 ```mermaid
 gantt
     title Exam_JY
@@ -27,3 +28,6 @@ gantt
     정시 합격자 발표         :jungsi_result, 2026-01-25, 2026-02-05
     정시 합격자 등록         :jungsi_register, 2026-02-07, 2026-02-10
 ```
+## 실행 계획
+
+## 결과
