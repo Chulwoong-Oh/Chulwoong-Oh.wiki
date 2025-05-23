@@ -1,3 +1,5 @@
+## OJY 수능 성공 계획
+
 ```mermaid
 gantt
     title Exam_JY
